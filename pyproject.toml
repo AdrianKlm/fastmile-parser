@@ -7,6 +7,7 @@ name = "fastmile-parser"
 version = "0.1.0"
 description = "Shared Nokia FastMile router snapshot parser"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
   "requests>=2.32",
