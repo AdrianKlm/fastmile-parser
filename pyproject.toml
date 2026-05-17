@@ -14,6 +14,11 @@ dependencies = [
   "beautifulsoup4>=4.12",
 ]
 
+[project.urls]
+Homepage = "https://github.com/AdrianKlm/fastmile-parser"
+Repository = "https://github.com/AdrianKlm/fastmile-parser"
+Issues = "https://github.com/AdrianKlm/fastmile-parser/issues"
+
 [project.optional-dependencies]
 dev = [
   "pytest>=8.0",
